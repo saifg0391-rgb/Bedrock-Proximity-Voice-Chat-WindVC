@@ -1,0 +1,15 @@
+WINDVC — APPLICATION INFORMATION
+
+Application Name: WindVC
+Package Name: com.windvc
+Platform: Android
+Project Type: Minecraft Bedrock Proximity Voice Chat
+
+Developer: WindXr
+Brand: WindX
+Organization: WindXBazaar
+Contact: Discord — windx.io
+
+WindVC is designed to provide proximity-based voice communication for Minecraft Bedrock players.
+
+© 2026 WindX / WindXr.

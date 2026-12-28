@@ -1,0 +1,27 @@
+WINDVC — APPLICATION TERMS OF USE
+
+ALLOWED:
+✓ Free personal use.
+✓ Installing the original APK.
+✓ Using the application with supported Minecraft Bedrock environments.
+✓ Sharing the original APK for free with all credits and license notices intact.
+
+NOT ALLOWED:
+✗ Modifying the original application.
+✗ Changing the application name to claim it as your own.
+✗ Replacing the original developer identity.
+✗ Removing WindX branding.
+✗ Claiming ownership or authorship.
+✗ Selling or reselling the APK.
+✗ Unauthorized commercial redistribution.
+✗ Publishing modified versions as official releases.
+✗ Distributing malicious or misleading copies under the WindVC identity.
+
+These conditions apply to all users.
+
+Creator: WindXr
+Brand: WindX
+Project: WindVC
+Discord: windx.io
+
+See LICENSE.txt for complete details.

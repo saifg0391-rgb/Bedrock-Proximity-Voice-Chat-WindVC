@@ -1,0 +1,50 @@
+WIND VC — APPLICATION LICENSE AGREEMENT
+
+Copyright © 2026 WindX / WindXr. All Rights Reserved.
+
+1. FREE USAGE
+   Everyone is permitted to download, install, and use the original WindVC application for personal use.
+
+2. NO MODIFICATION
+   Users are not permitted to modify, alter, reverse engineer, decompile, or create unauthorized modified versions of the application, except where applicable law does not allow such restrictions.
+
+3. NO REBRANDING
+   Removing or replacing the original WindX / WindXr branding, application identity, logo, or creator information is prohibited.
+
+4. NO FALSE OWNERSHIP
+   No individual or organization may claim to be the original developer, creator, or owner of WindVC.
+
+5. NO RESALE
+   Selling, reselling, renting, sublicensing, or commercially redistributing the application without written permission is prohibited.
+
+6. FREE DISTRIBUTION
+   The original application may be shared free of charge, provided its original identity, copyright notices, and license files remain intact.
+
+7. SOURCE CODE PROTECTION
+   The original source code, architecture, backend implementation, and application design are protected under applicable intellectual property laws.
+
+8. NO UNAUTHORIZED COMMERCIAL DISTRIBUTION
+   You may not publish or distribute WindVC as your own paid application or service.
+
+9. TERMINATION
+   Permission under this license may be terminated if these conditions are violated, subject to applicable law.
+
+10. DISCLAIMER
+    The application is provided "AS IS", without warranties of any kind, to the maximum extent permitted by law.
+
+ORIGINAL CREATOR:
+WindXr
+
+BRAND:
+WindX
+
+PROJECT:
+WindVC
+
+ORGANIZATION:
+WindXBazaar
+
+CONTACT:
+Discord: windx.io
+
+All Rights Reserved.

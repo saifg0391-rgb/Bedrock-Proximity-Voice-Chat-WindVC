@@ -1,0 +1,41 @@
+OFFICIAL WINDVC ATTRIBUTION
+
+PROJECT NAME:
+WindVC
+
+APPLICATION TYPE:
+Android Application
+
+PROJECT CATEGORY:
+Minecraft Bedrock Proximity Voice Chat
+
+ORIGINAL CREATOR:
+WindXr
+
+DEVELOPER BRAND:
+WindX
+
+ORGANIZATION:
+WindXBazaar
+
+PLATFORM:
+Android
+
+OFFICIAL CONTACT:
+Discord: windx.io
+
+COPYRIGHT:
+© 2026 WindX / WindXr. All Rights Reserved.
+
+ATTRIBUTION REQUIREMENTS:
+
+The original creator identity must remain unchanged.
+
+Do not remove or replace the creator's name.
+
+Do not claim ownership or authorship of WindVC.
+
+When redistributing the original application, preserve this attribution.
+
+Original Developer: WindXr
+Official Brand: WindX

@@ -1,0 +1,11 @@
+WINDVC — THIRD-PARTY NOTICES
+
+WindVC may include third-party libraries, frameworks, SDKs, and open-source components.
+
+Such components remain subject to their respective original licenses and copyright notices.
+
+This custom WindVC license does not override or replace the licenses of third-party components.
+
+Users and distributors must comply with the applicable third-party license terms.
+
+For third-party component information, refer to the relevant dependency documentation and license notices.

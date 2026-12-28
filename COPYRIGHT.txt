@@ -1,0 +1,34 @@
+WINDVC — COPYRIGHT NOTICE
+
+Copyright © 2026 WindX / WindXr.
+
+All Rights Reserved.
+
+PROJECT:
+WindVC Android Application
+
+ORIGINAL CREATOR:
+WindXr
+
+DEVELOPER BRAND:
+WindX
+
+ORGANIZATION:
+WindXBazaar
+
+CONTACT:
+Discord: windx.io
+
+PROTECTED MATERIALS:
+
+- Application source code.
+- Original application architecture.
+- User interface and visual designs.
+- Original logos and branding.
+- Original graphics and assets.
+- Backend implementation.
+- Original project documentation.
+
+No ownership rights are transferred through downloading, installing, or using the application.
+
+Unauthorized copying, modification, rebranding, false attribution, and resale are prohibited under the applicable license terms.
