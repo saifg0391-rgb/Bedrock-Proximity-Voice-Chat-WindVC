@@ -65,7 +65,9 @@ I have personally tested the following free hosting service, and it worked well:
 
 1. Create an account and set up a server.
 2. Open the server's File Manager.
+![WindVC App](Imgs/file.jpg)
 3. Extract `WindVCserver.zip` and upload the server files to your hosting server.
+![WindVC App](Imgs/upload.jpg)
 4. Start the server.
 
 ### Step 4: Get Your Server IP Address
@@ -79,6 +81,7 @@ You should find a connection command similar to this:
 ```
 
 Replace `SERVER_IP` with your actual server IP address.
+![WindVC App](Imgs/ip.jpg)
 
 Example:
 
@@ -92,7 +95,7 @@ Example:
 
 1. Open the WindVC application.
 2. Enter your server's IP address and port.
-
+![WindVC App](Imgs/paste.jpg)
 Example:
 
 ```text
