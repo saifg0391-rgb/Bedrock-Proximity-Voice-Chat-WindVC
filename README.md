@@ -1,6 +1,9 @@
 # WindVC – Bedrock Proximity Voice Chat
 
 **Bring real-time proximity voice chat to Minecraft Bedrock Edition!**
+![WindVC App](Imgs/Screenshot_20261229-174832.png)
+
+![WindVC App](Imgs/Screenshot_20261229-174822.png)
 
 WindVC is a proximity voice chat project designed for Minecraft Bedrock Edition. It includes an Android application, a Node.js voice server, and a Minecraft addon.
 
